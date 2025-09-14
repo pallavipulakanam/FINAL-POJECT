@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: lavender;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: skyblue;
+  padding: 1rem 2rem;
+  color: #fff;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin-left: 15px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+nav ul li a.active, nav ul li a:hover {
+  background: #0066cc;
+  border-radius: 5px;
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://media.licdn.com/dms/image/sync/v2/D5627AQFbFbTm6cxROQ/articleshare-shrink_800/B56ZiEkjLCHkAI-/0/1754570831101?e=2147483647&v=beta&t=bfDIfUy6uLnB2aS9uapgdEbN1wwpEupgy1I6_kBtPqs") center/cover;
+  text-align: center;
+  color: white;
+  padding: 5rem 2rem;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 10px 20px;
+  background: cadetblue;
+  color: palevioletred;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: violet;
+}
+
+/* Sections */
+.features, .services-list, .content {
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+}
+.features {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.services-list {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.service-card, .feature {
+  background: yellowgreen;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px indianred;
+}
+
+/* Page Header */
+.page-header {
+  background: mediumspringgreen;
+  color: lavenderblush;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Contact Form */
+.contact-form {
+  padding: 2rem;
+}
+.contact-form form {
+  display: grid;
+  gap: 1rem;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #004080;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: #004080;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+  }
+  nav ul.show {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
